@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz App</title>
+</head>
+<body>
+    
+    <header>
+        <section id="quiz-section">
+            <h1>Welcome to the Quiz App</h1>
+            <p>Test your knowledge with our fun quiz!</p>
+        </section>
+    </header>
+    <section id="start-btn-section" class="start-btn-section">
+        <div id="start-btn" onclick="startQuiz()">Start Quiz</div>
+    </section>
+    <div id="timer" class="hide">
+        Time left: 
+    </div>
+    <main>
+        <div class="quiz hide">
+            <h2 class="question">Question </h2>
+            <p class="question-text"></p>
+            <ul>
+                
+            </ul>
+            <button id="validate-btn" onclick="validateAnswer()">Validate</button>
+            <button id="next-btn" onclick="nextQuestion()">Next</button>
+            <button id="end-quiz" class="hide" onclick="endQuiz()">show results</button>
+        </div>
+        <div class="results hide">
+            <h2>Congrats! You Completed the Damn Quiz!</h2>
+            <span id="score"></span>
+            <p>Here are your results:</p>
+            <ul id="results-list"></ul>
+            <button onclick="retry()">Retry</button>
+            <div class="save-user-data">
+                <input type="text" placeholder="username" id="username">
+                <button onclick="saveUserData(document.querySelector('#username').value)">Save</button>
+                
+            </div>
+        </div>
+        <div class="to-slow hide">
+            <h1>Nigga u slow as an mf 3jouza! cut the bs and retry you weak ahh bih -_-</h1>
+            <button onclick="retry()">retry</button>
+        </div>
+        <div id="scores" class="hide"></div>
+    </main>
+</body>
+</html>
+<script src="scripts/App.js"></script>
